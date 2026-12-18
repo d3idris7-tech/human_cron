@@ -1,0 +1,21 @@
+name: human_cron
+description: A lightweight, zero-dependency Dart package that converts cron expressions into human-readable text in English and Arabic.
+version: 0.1.0
+homepage: https://github.com/d3idris7-tech/human_cron
+repository: https://github.com/d3idris7-tech/human_cron
+
+funding:
+  - https://github.com/d3idris7-tech/human_cron
+
+topics:
+  - cron
+  - arabic
+  - localization
+  - parser
+  - utilities
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dev_dependencies:
+  test: ^1.24.0
